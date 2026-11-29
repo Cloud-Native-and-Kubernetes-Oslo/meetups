@@ -106,7 +106,7 @@ Nye medlemmer som ønsker å bidra til driften av foreningen kan bli med som ass
 
 ## § 10 Signaturrett
 
-Det er «styret i felleskap» som innehar signaturrett.
+Det er «styret i fellesskap» som innehar signaturrett.
 
 ## § 11 Vedtektsendring
 
